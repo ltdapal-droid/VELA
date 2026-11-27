@@ -1,0 +1,1388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.vela{
+    background-color: black;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+}
+.text{
+    color: #e8d2a6;
+    font-weight: 300;
+    font-size: 30px;
+    margin-left: 130px;
+}
+.tex{
+    font-size: 11px;
+    color: #e8d2a6;
+    margin-left: 141px;
+}
+.glav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    gap: 30px;
+    font-size: 20px;    
+}
+.glav a{
+    text-decoration: none;
+    color: white;
+}
+.glav a:hover{
+    color: #dfb259;
+    transition: all 0.5s;
+    
+}
+.font-size{
+    font-weight: 400;
+}
+.zab{
+    color: white;
+    background: transparent;
+    border: 2px solid #e8d2a6;
+    border-radius: 100px;
+    padding: 18px 20px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 1s;
+    width: 173px;
+    margin-right: 40px;
+}
+.zab:hover{
+    background: #e8d2a6;
+    color: white;
+}    
+.fon{ 
+    background-image: url(img/Романтический\ ужин\ при\ свечах\ \(1\).png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    height: 97vh;
+    width: 100%;
+    display: flow-root;
+}
+.vkus{
+    color: #e69f11;
+    margin-left: 150px;
+    font-size: 13px;
+    margin-top: 140px;
+}
+.kyxne {
+    color: white;
+    font-size: 45px;
+    margin-left: 150px;
+    margin-top: 20px;
+    font-weight: 400;
+    
+}
+.restoran{
+    color: white;
+    font-size: 17px;
+    margin-left: 150px;
+    margin-top: 30px;
+    font-weight: 400;
+}
+.perexodit{
+    padding: 15px 20px;
+    background-color: #dfb259;
+    width: 230px;
+    margin-left: 150px;
+    margin-top: 60px;
+    border-radius: 100px;
+    display: flex;
+    color: black;
+    text-align: center;
+    justify-content: center;
+    text-decoration: none;
+}
+.perexodit img{
+    width: 30px;
+    height: 30px;
+    margin-left: 20px;
+}
+.perexodit:hover{
+    transition: all 0.5s;
+    color: black;
+}
+.perexodit h4{
+    margin-top: 4px;
+}
+.onas{
+    padding: 20px 40px;
+    border: solid 2px #dfb259;
+    border-radius: 100px;
+    width: 130px;
+    height: 60px;
+    margin-left: 50px;
+    margin-top: 60px;
+    color: wheat;
+    text-decoration: none;
+}
+.obydenyt{
+    display: flex;
+}
+.kategoryboss{
+    background-color: #000000e7;
+    width: 100%;
+    height: 130px;
+    display: flow-root;
+    display: flex;
+}
+.kategory{
+    color: white;
+    margin-top: 50px;
+    margin-left: 60px;
+    font-weight: 3  00;
+    font-size: 15px;
+}
+.vsepizzapastabludasalatdesertnapitki{
+    margin-left: 130px;
+    font-weight: 400;
+    margin-top: 60px;
+}
+.vsepizzapastabludasalatdesertnapitki a{
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.63);
+    margin: 10px 20px;
+}
+.vsepizzapastabludasalatdesertnapitki a:hover{
+    color: #dfb259;
+}
+.kartochkiboss{
+    display: flex;
+    background-color: #000000e7;
+    width: 100%;
+    height: 70vh;
+    justify-content: space-around;
+}
+.margarita{
+   border: solid 2px #d6d6d6;
+   height: 300px;
+   border-radius: 20px;
+}
+.margarita img{
+    width: 35vh;
+    height: 130px;
+     border-radius: 20px 20px 0px 0px;
+}
+.margarita h3{
+    color: white;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.margarita p{
+    color: gray;
+    margin-top: 10px;
+     margin-left: 10px;
+}
+.margarita h1{
+    color: #dfb259;
+    font-weight: 700;
+    font-size: 25px;
+    margin-top: 20px;
+     margin-left: 10px;
+}
+.pastasgribami{
+    border: solid 2px #d6d6d6;
+    height: 300px;
+    border-radius: 20px;
+}
+.pastasgribami img{
+    width: 35vh;
+    height: 130px;
+    border-radius: 20px 20px 0px 0px;
+}
+.pastasgribami h3{
+     color: white;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.pastasgribami p{
+     color: gray;
+    margin-top: 10px;
+     margin-left: 10px;
+}
+.pastasgribami h1{
+    color: #dfb259;
+    font-weight: 700;
+    font-size: 25px;
+    margin-top: 20px;
+     margin-left: 10px;
+}
+.steyk{
+    border: solid 2px #d6d6d6;
+    height: 300px;
+    border-radius: 20px;
+}
+.steyk img{
+    width: 35vh;
+    height: 125px;
+    border-radius: 20px 20px 0px 0px;
+}
+.steyk h3{
+     color: white;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.steyk p{
+     color: gray;
+    margin-top: 10px;
+     margin-left: 10px;
+}
+.steyk h1{
+     color: #dfb259;
+    font-weight: 700;
+    font-size: 25px;
+    margin-top: 25px;
+     margin-left: 10px;
+}
+.cezar{
+    border: solid 2px #d6d6d6;
+    height: 300px;
+    border-radius: 20px;
+}
+.cezar img{
+    width: 35vh;
+    height: 125px;
+    border-radius: 20px 20px 0px 0px;
+}
+.cezar h3{
+     color: white;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.cezar p{
+     color: gray;
+    margin-top: 10px;
+     margin-left: 10px;
+}
+.cezar h1{
+     color: #dfb259;
+    font-weight: 700;
+    font-size: 25px;
+    margin-top: 5px;
+     margin-left: 10px;
+}
+.fondan{
+    border: solid 2px #d6d6d6;
+    height: 300px;
+    border-radius: 20px;
+}
+.fondan img{
+     width: 35vh;
+    height: 125px;
+    border-radius: 20px 20px 0px 0px;
+}
+.fondan h3{
+    color: white;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.fondan p{
+    color: gray;
+    margin-top: 10px;
+     margin-left: 10px;
+}
+.fondan h1{
+    color: #dfb259;
+    font-weight: 700;
+    font-size: 25px;
+    margin-top: 20px;
+     margin-left: 10px;
+}
+        .fon{
+        background-image: url(img/dark-hand-painted-alcohol-ink-background-with-gold-glitter-elements_1048-22247\ \(1\).avif);
+        background-repeat: no-repeat;
+        background-size: 100%;
+        height: 500vh;
+        width: 100%;
+        display: flow-root;
+        }
+        .nadpisi{
+            text-align: center;
+        }
+        .nadpisi h1{
+             color: #e69f11;
+             font-size: 50px;
+             font-weight: 700;
+             margin-top: 150px;
+        }
+        .nadpisi h2{
+            color: rgba(255, 255, 255, 0.692);
+            font-size: 30px;
+            font-weight: 300;
+        }
+        .nadpisi h3{
+            color: #e69f11;
+            font-size: 90px;
+            margin-top: 10px;
+        }
+        .pizza{
+            color: rgba(255, 255, 255, 0.836);
+            margin-top: 50px;
+            font-size: 20px;
+        }
+        .Pizzaimg1{
+            width: 470px;
+            height: 300px;
+            border-radius: 20px;
+        }
+        .Pizzaimg2{
+            height: 300px;
+            width: 470px;
+            border-radius: 20px;
+        }
+        .Pizzaimg3{
+            height: 300px;
+            width: 470px;
+            border-radius: 20px;
+            margin-top: 70px;
+        }
+        .Pizzaimg4{
+            height: 300px;
+            width: 470px;
+            border-radius: 20px;
+            margin-top: 70px;
+        }
+        .pizza1{
+            text-align: center;
+        }
+        .pizza2{
+            text-align: center;
+        }
+        .pizza3{
+            text-align: center;
+        }
+        .pizza4{
+            text-align: center;
+        }
+        .pizza1pizza2{
+            gap: 50px;
+            display: flex;
+            margin-left: 150px;
+        }
+        .pizza3pizza4{
+            display: flex;
+            gap: 50px;
+            margin-left: 150px;
+        }
+        .textt{
+            text-align: center;
+            color: white;
+            margin-top: 50px;
+            font-size: 40px;
+        }
+        .pasta{
+            background-image: url(img/dark-hand-painted-alcohol-ink-background-with-gold-glitter-elements_1048-22247\ \(1\).avif);
+        background-repeat: no-repeat;
+        background-size: 100%;
+        height: 160vh;
+        width: 100%;
+        display: flow-root;
+        color: white;
+        }
+        .Pastaimg1{
+             height: 310px;
+            width: 420px;
+            border-radius: 20px;
+            margin-top: 70px;
+        }
+        .Pastaimg2{
+             height: 300px;
+            width: 470px;
+            border-radius: 30px;
+            margin-top: 70px;
+        }
+        .Pastaimg3{
+             height: 300px;
+            width: 470px;
+            border-radius: 20px;
+            margin-top: 70px;
+        }
+        .Pastaimg4{
+             height: 300px;
+            width: 470px;
+            border-radius: 20px;
+            margin-top: 70px;
+        }
+        .pasta1{
+            text-align: center;
+        }
+        .pasta2{
+            text-align: center;
+        }
+        .pasta1pasta2{
+             gap: 50px;
+            display: flex;
+            margin-left: 150px;
+        }
+        .pasta3{
+            text-align: center;
+        }
+        .pasta4{
+            text-align: center;
+        }
+        .pasta3pasta4{
+            gap: 50px;
+            display: flex;
+            margin-left: 150px;
+        }
+        .bluda{
+            color: white;
+            background-image: url(img/dark-hand-painted-alcohol-ink-background-with-gold-glitter-elements_1048-22247\ \(1\).avif);
+        background-repeat: no-repeat;
+        background-size: 100%;
+        height: 165vh;
+        width: 100%;
+        display: flow-root;
+        }
+        .Bludaimg1{
+             height: 310px;
+            width: 420px;
+            border-radius: 20px;
+            margin-top: 70px;
+        }
+        .Bludaimg2{
+             height: 310px;
+            width: 420px;
+            border-radius: 20px;
+            margin-top: 70px;
+        }
+        .Bludaimg3{
+             height: 310px;
+            width: 420px;
+            border-radius: 20px;
+            margin-top: 70px;
+        }
+        .Bludaimg4{
+             height: 310px;
+            width: 420px;
+            border-radius: 20px;
+            margin-top: 70px;
+        }
+        .bluda1{
+            text-align: center;
+        }
+        .bluda2{
+            text-align: center;
+        }
+        .bluda1bluda2{
+            gap: 50px;
+            display: flex;
+            margin-left: 150px;
+        }
+        .bluda3{
+            text-align: center;
+        }
+        .bluda4{
+            text-align: center;
+        }
+        .bluda3bluda4{
+             gap: 50px;
+            display: flex;
+            margin-left: 150px;
+        }
+        .salaty{
+            color: white;
+            background-image: url(img/dark-hand-painted-alcohol-ink-background-with-gold-glitter-elements_1048-22247\ \(1\).avif);
+        background-repeat: no-repeat;
+        background-size: 100%;
+        height: 165vh;
+        width: 100%;
+        display: flow-root;
+        }
+        .salaty1{
+            text-align: center;
+        }
+        .salaty2{
+            text-align: center;
+        }
+        .salaty1salaty2{
+             gap: 50px;
+            display: flex;
+            margin-left: 150px;
+        }
+        .salaty3{
+            text-align: center;
+        }
+        .salaty4{
+            text-align: center;
+        }
+        .salaty3salaty4{
+             gap: 50px;
+            display: flex;
+            margin-left: 150px;
+        }
+        .Salatyimg1{
+             height: 310px;
+            width: 420px;
+            border-radius: 20px;
+            margin-top: 70px;
+        }
+        .Salatyimg2{
+             height: 310px;
+            width: 420px;
+            border-radius: 20px;
+            margin-top: 70px;
+        }
+        .Salatyimg3{
+             height: 310px;
+            width: 420px;
+            border-radius: 20px;
+            margin-top: 70px;
+        }
+        .Salatyimg4{
+             height: 310px;
+            width: 420px;
+            border-radius: 20px;
+            margin-top: 70px;
+        }
+        .deserty{
+            color: white;
+            background-image: url(img/dark-hand-painted-alcohol-ink-background-with-gold-glitter-elements_1048-22247\ \(1\).avif);
+        background-repeat: no-repeat;
+        background-size: 100%;
+        height: 165vh;
+        width: 100%;
+        display: flow-root;
+        }
+        .deserty1{
+            text-align: center;
+        }
+        .deserty2{
+            text-align: center;
+        }
+        .deserty3{
+            text-align: center;
+        }
+        .deserty4{
+            text-align: center;
+        }
+        .Desertyimg1{
+             height: 310px;
+            width: 420px;
+            border-radius: 20px;
+            margin-top: 70px;
+        }
+        .Desertyimg2{
+             height: 310px;
+            width: 420px;
+            border-radius: 20px;
+            margin-top: 70px;
+        }
+        .Desertyimg3{
+             height: 310px;
+            width: 420px;
+            border-radius: 20px;
+            margin-top: 70px;
+        }
+        .Desertyimg4{
+             height: 310px;
+            width: 420px;
+            border-radius: 20px;
+            margin-top: 70px;
+        }
+        .deserty1deserty2{
+             gap: 50px;
+            display: flex;
+            margin-left: 150px;
+        }
+        .deserty3deserty4{
+             gap: 50px;
+            display: flex;
+            margin-left: 150px;
+        }
+        .napitki{
+            color: white;
+            background-image: url(img/dark-hand-painted-alcohol-ink-background-with-gold-glitter-elements_1048-22247\ \(1\).avif);
+        background-repeat: no-repeat;
+        background-size: 100%;
+        height: 190vh;
+        width: 100%;
+        display: flow-root;
+        }
+        .napitki1{
+             text-align: center;
+        }
+        .napitki2{
+             text-align: center;
+        }
+        .napitki3{
+             text-align: center;
+        }
+        .napitki4{
+             text-align: center;
+        }
+        .Napitkiimg1{
+             height: 310px;
+            width: 420px;
+            border-radius: 20px;
+            margin-top: 70px;
+        }   
+        .Napitkiimg2{
+             height: 310px;
+            width: 420px;
+            border-radius: 20px;
+            margin-top: 70px;
+        }
+        .Napitkiimg3{
+             height: 310px;
+            width: 420px;
+            border-radius: 20px;
+            margin-top: 70px;
+        }
+        .Napitkiimg4{
+             height: 340px;
+            width: 320px;
+            border-radius: 20px;
+            margin-top: 70px;
+        }
+        .napitki1napitki2{
+             gap: 50px;
+            display: flex;
+            margin-left: 150px;
+        }
+        .napitki3napitki4{
+             gap: 50px;
+            display: flex;
+            margin-left: 150px;
+        }
+        .glav a.active{
+    color: #efd095;
+    position: relative;
+    display: inline-block;
+}
+.glav a.active::after{
+    content: "";
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #e69f11;
+}
+.burger-overley{
+    display: none;
+}
+.burger-panel{
+    display: none;
+}
+@media (min-width: 320px) and (max-width: 600px){
+    body{
+        width: 100%;
+        background: url();
+    }
+    .glav{
+        display: none;
+    }
+    .text{
+        margin-left: 40px;
+    }
+    .tex{
+        margin-left: 51px;
+    }
+    .burger{
+       display: flex;
+       flex-direction: column;
+       gap: 6px;
+       margin-right: 20px;
+    }
+    .burger span{
+        display: block;
+        width: 28px;
+        height: 2px;
+        background-color: #e8d095;
+    }
+    .restoran{
+        font-size: 14px;
+        margin-top: 20px;
+    }
+    .zab{
+        display: none;
+    }
+    .vela{
+        box-sizing: border-box;
+        margin-left: 0;
+    }
+    .burger-panel{
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 80%;
+        max-width: 360px;
+        height: 100vh;
+        background-color: #090807;
+        border-left: 1px solid #b89559;
+        border-radius: 25px 0 0 25px;
+        z-index: 1001;
+        padding: 25px 18px;
+
+        transform: translateX(100%);
+        transition: 0.4s ease;
+
+        display: flex;
+        flex-direction: column;
+    }
+    .burger-panel.active{
+        transform: translateX(0);
+    }
+    .burger-overley{
+        position: fixed;
+        inset: 0;
+        background-color: rgba(0,0,0,0.7);
+        opacity: 0;
+        visibility: hidden;
+        transition: 0.4s;
+        z-index: 1000;
+    }
+    .burger-overley.active{
+        opacity: 1;
+        visibility: visible;
+    }
+    .burger-top{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-bottom: 25px;
+        border-bottom: 1px solid #80683f;
+    }
+    .burger-logo span{
+         display: block;
+         font-size: 10px;
+         letter-spacing: 4px;
+    }
+    .burger-close{
+        background: none;
+        border: none;
+        color: #c49a5a;
+        font-size: 38px;
+        cursor: pointer;
+    }
+    .burger-links{
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 25px;
+    }
+    .burger-links a{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px;
+        border: 1px solid #29231b;
+        border-radius: 20px;
+        color: #eee2ce;
+        text-decoration: none;
+    }
+    .burger-links a span{
+        color: #c49a5a;
+        font-size: 25px;
+    }
+    .burger-social{
+        margin-top: auto;
+        padding: 20px 0;
+        border-top: 1px solid #80683f;
+        display: flex;
+        justify-content: space-between;
+        color: #c49a5a;
+        font-size: 10px;
+    }
+    .fon{
+        background-color: rgb(70, 70, 70);
+        background-repeat: no-repeat;
+        background-size: 100%;
+        height: 120vh;
+        width: 100%;
+        display: flow-root;
+    }
+    .pizza{
+        background-color: rgb(70, 70, 70);
+        background-repeat: no-repeat;
+        background-size: 100%;
+        height: 280vh;
+        width: 100%;
+        display: flow-root;
+        margin-top: 0;
+    }
+    .Pizzaimg1{
+        width: 300px;
+        height: 200px;
+        margin-top: 40px; 
+    }
+    .Pizzaimg2{
+        width: 300px;
+        height: 200px;
+        margin-top: 30px;
+    }
+    .Pizzaimg3{
+        width: 300px;
+        height: 200px;
+    }
+    .Pizzaimg4{
+       width: 300px;
+        height: 200px;
+    }
+    .pizza1pizza2{
+        margin-left: 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .pizza3pizza4{
+        margin-left: 10px;
+        display: flex;
+        gap: 10px;
+        flex-direction: column;
+    }
+    .pasta{
+        background-color: rgb(70, 70, 70);
+        background-repeat: no-repeat;
+        background-size: 100%;
+        height: 250vh;
+        width: 100%;
+        margin-top: 0;
+    }
+    .Pastaimg1{
+         width: 300px;
+        height: 200px;
+        margin-top: 40px; 
+    }
+    .Pastaimg2{
+        width: 300px;
+        height: 200px;
+        margin-top: 30px;
+    }
+    .Pastaimg3{
+        width: 300px;
+        height: 200px;
+    }
+    .Pastaimg4{
+        width: 300px;
+        height: 200px;
+    }
+    .pasta1pasta2{
+        margin-left: 0px;
+        display: flex;
+        gap: 0;
+        flex-direction: column;
+    }
+    .pasta3pasta4{
+        margin-left: 0px;
+        display: flex;
+        gap: 0;
+        flex-direction: column;
+    }
+    .pasta1{
+        background-color: rgb(70, 70, 70);
+        width: 100%;
+    }
+    .pasta2{
+        background-color: rgb(70, 70, 70);
+        margin-top: 0;
+        width: 100%;
+    }
+    .pasta3{
+        background-color: rgb(70, 70, 70);
+        width: 100%;
+    }
+    .pasta4{
+        background-color: rgb(70, 70, 70);
+        width: 100%;
+    }
+    .textt{
+        background-color: rgb(70, 70, 70);
+        margin-top: 0px;
+    }
+    .bluda{
+        background-color: rgb(70, 70, 70);
+        background-repeat: no-repeat;
+        background-size: 100%;
+        height: 260vh;
+        width: 100%;
+        margin-top: 0;
+    }
+    .Bludaimg1{
+         width: 300px;
+        height: 200px;
+        margin-top: 40px; 
+    }
+    .Bludaimg2{
+        width: 300px;
+        height: 200px;
+        margin-top: 30px;
+    }
+    .Bludaimg3{
+        width: 300px;
+        height: 200px;
+    }
+    .Bludaimg4{
+        width: 300px;
+        height: 200px;
+    }
+    .bluda1bluda2{
+        margin-left: 0px;
+        display: flex;
+        gap: 0;
+        flex-direction: column;
+    }
+    .bluda3bluda4{
+        margin-left: 0px;
+        display: flex;
+        gap: 0;
+        flex-direction: column;
+    }
+    .bluda1{
+        background-color: rgb(70, 70, 70);
+        width: 100%;
+    }
+    .bluda2{
+        background-color: rgb(70, 70, 70);
+        margin-top: 0;
+        width: 100%;
+    }
+    .bluda3{
+        background-color: rgb(70, 70, 70);
+        width: 100%;
+    }
+    .bluda4{
+        background-color: rgb(70, 70, 70);
+        width: 100%;
+    }
+    .salaty{
+        background-color: rgb(70, 70, 70);
+        background-repeat: no-repeat;
+        background-size: 100%;
+        height: 260vh;
+        width: 100%;
+        margin-top: 0;
+    }
+    .Salatyimg1{
+         width: 300px;
+        height: 200px;
+        margin-top: 40px; 
+    }
+    .Salatyimg2{
+        width: 300px;
+        height: 200px;
+        margin-top: 30px;
+    }
+    .Salatyimg3{
+        width: 300px;
+        height: 200px;
+    }
+    .Salatyimg4{
+        width: 300px;
+        height: 200px;
+    }
+    .salaty1salaty2{
+        margin-left: 0px;
+        display: flex;
+        gap: 0;
+        flex-direction: column;
+    }
+    .salaty3salaty4{
+        margin-left: 0px;
+        display: flex;
+        gap: 0;
+        flex-direction: column;
+    }
+    .salaty1{
+        background-color: rgb(70, 70, 70);
+        width: 100%;
+    }
+    .salaty2{
+        background-color: rgb(70, 70, 70);
+        margin-top: 0;
+        width: 100%;
+    }
+    .salaty3{
+        background-color: rgb(70, 70, 70);
+        width: 100%;
+    }
+    .salaty4{
+        background-color: rgb(70, 70, 70);
+        width: 100%;
+    }
+    .deserty{
+        background-color: rgb(70, 70, 70);
+        background-repeat: no-repeat;
+        background-size: 100%;
+        height: 260vh;
+        width: 100%;
+        margin-top: 0;
+    }
+    .Desertyimg1{
+         width: 300px;
+        height: 200px;
+        margin-top: 40px; 
+    }
+    .Desertyimg2{
+        width: 300px;
+        height: 200px;
+        margin-top: 30px;
+    }
+    .Desertyimg3{
+        width: 300px;
+        height: 200px;
+    }
+    .Desertyimg4{
+        width: 300px;
+        height: 200px;
+    }
+    .deserty1deserty2{
+        margin-left: 0px;
+        display: flex;
+        gap: 0;
+        flex-direction: column;
+    }
+    .deserty3deserty4{
+        margin-left: 0px;
+        display: flex;
+        gap: 0;
+        flex-direction: column;
+    }
+    .deserty1{
+        background-color: rgb(70, 70, 70);
+        width: 100%;
+    }
+    .deserty2{
+        background-color: rgb(70, 70, 70);
+        margin-top: 0;
+        width: 100%;
+    }
+    .deserty3{
+        background-color: rgb(70, 70, 70);
+        width: 100%;
+    }
+    .deserty4{
+        background-color: rgb(70, 70, 70);
+        width: 100%;
+    }
+    .napitki{
+        background-color: rgb(70, 70, 70);
+        background-repeat: no-repeat;
+        background-size: 100%;
+        height: 280vh;
+        width: 100%;
+        margin-top: 0;
+    }
+    .Napitkiimg1{
+         width: 300px;
+        height: 200px;
+        margin-top: 40px; 
+    }
+    .Napitkiimg2{
+        width: 300px;
+        height: 200px;
+        margin-top: 30px;
+    }
+    .Napitkiimg3{
+        width: 300px;
+        height: 200px;
+    }
+    .Napitkiimg4{
+        width: 280px;
+        height: 270px;
+    }
+    .napitki1napitki2{
+        margin-left: 0px;
+        display: flex;
+        gap: 0;
+        flex-direction: column;
+    }
+    .napitki3napitki4{
+        margin-left: 0px;
+        display: flex;
+        gap: 0;
+        flex-direction: column;
+    }
+    .napitki1{
+        background-color: rgb(70, 70, 70);
+        width: 100%;
+    }
+    .napitki2{
+        background-color: rgb(70, 70, 70);
+        margin-top: 0;
+        width: 100%;
+    }
+    .napitki3{
+        background-color: rgb(70, 70, 70);
+        width: 100%;
+    }
+    .napitki4{
+        background-color: rgb(70, 70, 70);
+        width: 100%;
+    }
+    .nadpisi h1{
+        font-size: 40px;
+        margin-top: 100px;
+    }
+    .nadpisi h2{
+        font-size: 20px;
+    }
+    .nadpisi h3{
+        font-size: 40px;
+        margin-bottom: 20px;
+    }
+}
+@media (min-width: 601px) and (max-width: 1024px){
+    .text{
+        margin-left: 30px;
+        font-size: 18px;
+    }
+    .tex{
+        margin-left: 35px;
+        font-size: 8px;
+    }
+    .glav{
+        gap: 15px;
+        font-size: 13px;
+        margin-left: -10px;
+    }
+    .zab{
+        margin-right: 550px;
+        font-size: 12px;
+        width: 157px;
+    }
+}
+    </style>
+</head>
+<body>
+<div class="vela">
+        <div>
+            <h1 class="text">V E L A</h1>
+            <h5 class="tex">RESTAURANT</h5>
+        </div>
+        <div class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+        </div>
+    <div class="glav">
+        <a href="index.html">Главная</a>
+        <a href="menu.html" class="active">Меню</a>
+        <a href="onas.html">О нас</a>
+        <a href="galerey.html">Галерея</a>
+        <a href="contacty.html">Контакты</a>
+    </div>
+    <h1 class="zab">Зaбронировать стол</h1>
+</div>
+
+    <div class="burger-overley"></div>
+<div class="burger-panel">
+    <div class="burger-top">
+        <div class="burger-logo">
+            VELA
+            <span>RESTAURANT</span>
+        </div>
+
+        <button class="burger-close">x</button>
+    </div>
+    <div class="burger-links">
+        <a href="index.html">Главная <span>></span></a>
+        <a href="menu.html">Меню <span>></span></a>
+        <a href="onas.html">О нас <span>></span></a>
+        <a href="galerey.html">Галерея <span>></span></a>
+        <a href="contacty.html">Контакты <span>></span></a>
+    </div>
+
+    <div class="burger-social">
+        <span>INSTAGRAM</span>
+        <span>TELEGRAM</span>
+        <span>YOUTUBE</span>
+    </div>
+</div>
+
+    <div class="fon">
+        <div class="nadpisi">
+            <h1>&mdash; V E L A &mdash;</h1>
+            <h2>R E S T A U R A N T</h2>
+            <h3>MENU</h3>
+        </div>
+         
+        <div class="pizza">
+            <h1 class="textt">Пицца</h1>
+          <div class="pizza1pizza2">
+            <div class="pizza1">
+            <img src="img/pizza-margherita--2000x1200.jpg" alt="" class="Pizzaimg1" >
+            <h2>Маргарита</h2>
+            <h5>Моцарелла, томаты, базилик, томатный соус.</h5>
+            </div>
+            
+            <div class="pizza2">
+            <img src="img/pizza-salami-pepper-e1567853732634.jpg" class="Pizzaimg2">
+            <h2>Пепперони</h2>
+            <h5>Пепперони, моцарелла, томатный соус.</h5>
+            </div>
+          </div>
+          <div class="pizza3pizza4">
+            <div class="pizza3">
+            <img src="img/93301.webp" class="Pizzaimg3">
+            <h2>Четыре сыра</h2>
+            <h5>Моцарелла, горгонзола, пармезан сливочный сыр.</h5>
+            </div>
+
+            <div class="pizza4">
+            <img src="img/100271166.jpg" class="Pizzaimg4">
+            <h2>Курица и грибы</h2>
+            <h5>Курица, шампиньоны, моцарелла,
+                сливочный соус.
+            </h5>
+            </div>
+           </div>
+        </div>
+        <h1 class="textt">Паста</h1>
+        <div class="pasta">
+            
+          <div class="pasta1pasta2">
+            <div class="pasta1">
+                <img src="img/images (9).jpg" class="Pastaimg1">
+                <h2>Карбонара</h2>
+                <h5>Спагетти, бекон, яйцо, пармезан, сливочный соус.</h5>
+            </div>
+            <div class="pasta2">
+                <img src="img/1600x1600.webp" class="Pastaimg2">
+                <h2>Феттучини с курицей</h2>
+                <h5>Феттучини, курица, сливки, пармезан.</h5>
+            </div>
+          </div>
+          <div class="pasta3pasta4">
+            <div class="pasta3">
+                <img src="img/Vkusnaya-pasta-s-gribami.jpg" class="Pastaimg3">
+                <h2>Паста с грибами</h2>
+                <h5>Пенне, шампиньоны, сливки, пармезан.</h5>
+            </div>
+            <div class="pasta4">
+                <img src="img/images (11).jpg" class="Pastaimg4">
+                <h2>Болоньезе</h2>
+                <h5>Спагетти, говяжий фарш, томаты, пармезан.</h5>
+            </div>
+          </div>
+        </div>
+        <div class="bluda">
+            <h1 class="textt">Горячие блюда</h1>
+          <div class="bluda1bluda2">
+            <div class="bluda1">
+                <img src="img/1600x1600 (1).webp" class="Bludaimg1">
+                <h2>Стейк Рибай</h2>
+                <h5>Говядина, розмарин, овощи, фирменный соус.</h5>
+            </div>
+            <div class="bluda2">
+                <img src="img/images (12).jpg" class="Bludaimg2">
+                <h2>Куриное филе гриль</h2>
+                <h5>Куриное филе, картофельное пюре, овощи.</h5>
+            </div>
+          </div>
+          <div class="bluda3bluda4">
+            <div class="bluda3">
+                <img src="img/images (13).jpg" class="Bludaimg3">
+                <h2>Лосось на гриле</h2>
+                <h5>Лосось, лимон, спаржа, сливочный соус.</h5>
+            </div>
+            <div class="bluda4">
+                <img src="img/images_cms-image-000116571.jpg" class="Bludaimg4">
+                <h2>Медальоны из говядины</h2>
+                <h5>Говядина, грибной соус, картофельное пюре.</h5>
+            </div>
+          </div>
+        </div>
+        <div class="salaty">
+            <h1 class="textt">Салаты</h1>
+          <div class="salaty1salaty2">
+            <div class="salaty1">
+                 <img src="img/images (14).jpg" class="Salatyimg1">
+                 <h2>Цезарь с курицей</h2>
+                 <h5>Курица, салат романо, пармезан, сухарики, сщус "Цезарь".</h5>
+            </div>
+            <div class="salaty2">
+                <img src="img/images (15).jpg" class="Salatyimg2">
+                <h2>Греческий салат</h2>
+                <h5>Томаты, огурцы, фета, оливки, красный лук.</h5>
+            </div>
+          </div>
+          <div class="salaty3salaty4">
+            <div class="salaty3">
+                <img src="img/images (16).jpg" class="Salatyimg3">
+                <h2>Буратта с томатами</h2>
+                <h5>Сыр буратта, томаты, базилик, оливковое масло.</h5>
+            </div>
+            <div class="salaty4">
+                <img src="img/images (17).jpg" class="Salatyimg4">
+                <h2>Теплый салат с говядиной</h2>
+                <h5>Говядина, руколла, томаты черри, пармезан.</h5>
+            </div>
+          </div>
+        </div>
+        <div class="deserty">
+            <h1 class="textt">Десерты</h1>
+          <div class="deserty1deserty2">
+            <div class="deserty1">
+                <img src="img/1285101_57511-710x550x (1).jpg" class="Desertyimg1">
+                <h2>Шоколадный фондан</h2>
+                <h5>Шоколадный бисквит, жидкая шоколадная начинка.</h5>
+            </div>
+            <div class="deserty2">
+                <img src="img/images (18).jpg" class="Desertyimg2">
+                <h2>Чизкейк</h2>
+                <h5>Сливочный сыр, песочная основа, ягодный соус.</h5>
+            </div>
+          </div>
+          <div class="deserty3deserty4">
+            <div class="deserty3">
+                <img src="img/393673018083.png.webp" class="Desertyimg3">
+                <h2>Тирамису</h2>
+                <h5>Маскарпоне, кофе, печенье савоярди, какао.</h5>
+            </div>
+            <div class="deserty4">
+                <img src="img/images (19).jpg" class="Desertyimg4">
+                <h2>Панна-котта</h2>
+                <h5>Сливки, ваниль, ягодный соус.</h5>
+            </div>
+          </div>
+        </div>
+        <div class="napitki">
+            <h1 class="textt">Напитки</h1>
+          <div class="napitki1napitki2">
+            <div class="napitki1">
+                <img src="img/images (20).jpg" class="Napitkiimg1">
+                <h2>Эспрессо</h2>
+                <h5>Свежемолотые кофейные зерна, вода.</h5>
+            </div>
+            <div class="napitki2">
+                <img src="img/Coffee_Cappuccino_Cream_Cup_Saucer_525045_2048x1152.jpg" class="Napitkiimg2">
+                <h2>Капучино</h2>
+                <h5>Эспрессо, молоко, молочная пена.</h5>
+            </div>
+          </div>
+          <div class="napitki3napitki4">
+            <div class="napitki3">
+                <img src="img/preview_2063a49b73d3417d43bb36a891854d07.jpg" class="Napitkiimg3">
+                <h2>Айс-латте</h2>
+                <h5>Эспрессо, молоко, лед.</h5>
+            </div>
+            <div class="napitki4">
+                <img src="img/images (21).jpg" class="Napitkiimg4">
+                <h2>Ягодный лимонад</h2>
+                <h5>Ягоды, лимон, вода, мята.</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+      <script src="script.js"></script>
+</body>
+</html>

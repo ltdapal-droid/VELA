@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.vela{
+    background-color: black;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+
+}
+.text{
+    color: #e8d2a6;
+    font-weight: 300;
+    font-size: 30px;
+    margin-left: 130px;
+}
+.tex{
+    font-size: 11px;
+    color: #e8d2a6;
+    margin-left: 141px;
+}
+.glav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    gap: 30px;
+    font-size: 20px;    
+}
+.glav a{
+    text-decoration: none;
+    color: white;
+}
+.glav a:hover{
+    color: #dfb259;
+    transition: all 0.5s;
+    
+}
+.font-size{
+    font-weight: 400;
+}
+.zab{
+    color: white;
+    background: transparent;
+    border: 2px solid #e8d2a6;
+    border-radius: 100px;
+    padding: 18px 20px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 1s;
+    width: 173px;
+    margin-right: 40px;
+}
+.zab:hover{
+    background: #e8d2a6;
+    color: white;
+}   
+.velagallery{
+    background-image: url(img/elegant-black-gold-marble-effect-background-with-gold-glitter_1048-18886\ \(2\).avif);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    height: 250vh;
+    width: 100%;
+    display: flow-root;
+    gap: 50px;
+}
+
+.intereriatmosfera h1{
+    color: #e8dcc5;
+    margin-top: 100px;
+    margin-left: 165px;
+}
+.intereriatmosferaimg1{
+    height: 310px;
+    width: 420px;
+    border-radius: 20px;
+    margin-left: 160px;
+}
+.intereriatmosferaimg2{
+    height: 310px;
+    width: 470px;
+    border-radius: 20px;
+}
+.intereriatmosferaimg3{
+    height: 310px;
+    width: 420px;
+    border-radius: 20px;
+    margin-left: 160px;
+}
+.intereriatmosferaimg4{
+   height: 310px;
+    width: 420px;
+    border-radius: 20px;
+}
+.intereriatmosferaimg1intereriatmosferaimg2{
+    display: flex;
+    margin-top: 30px;
+    gap: 50px;
+}
+.intereriatmosferaimg3intereriatmosferaimg4{
+    display: flex;
+    margin-top: 30px;
+    gap: 50px;
+}
+.nashibluda{
+    background-image: url(img/elegant-black-gold-marble-effect-background-with-gold-glitter_1048-18886\ \(2\).avif);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    height: 183vh;
+    width: 100%;
+    display: flow-root;
+    gap: 50px;
+}
+.nashibluda h1{
+    color: #e8dcc5;
+    margin-top: 50px;
+    margin-left: 165px;
+}
+.nashibludaimg1{
+    height: 300px;
+    width: 470px;
+    border-radius: 20px;
+     margin-left: 160px;
+}
+.nashibludaimg2{
+    height: 300px;
+    width: 470px;
+    border-radius: 20px;
+}
+.nashibludaimg3{
+    height: 300px;
+    width: 470px;
+    border-radius: 20px;
+     margin-left: 160px;
+}
+.nashibludaimg4{
+    height: 300px;
+    width: 470px;
+    border-radius: 20px;
+}
+.nashibludaimg5{
+    height: 300px;
+    width: 470px;
+    border-radius: 20px;
+     margin-left: 160px;
+}
+.nashibludaimg6{
+    height: 300px;
+    width: 430px;
+    border-radius: 20px;
+}
+.nashibludaimg1nashibludaimg2{
+    display: flex;
+    margin-top: 30px;
+    gap: 50px;
+}
+.nashibludaimg3nashibludaimg4{
+    display: flex;
+    margin-top: 30px;
+    gap: 50px;
+}
+.nashibludaimg5nashibludaimg6{
+    display: flex;
+    margin-top: 30px;
+    gap: 50px;
+}
+.desertyinapitki{
+     background-image: url(img/elegant-black-gold-marble-effect-background-with-gold-glitter_1048-18886\ \(2\).avif);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    height: 125vh;
+    width: 100%;
+    display: flow-root;
+    gap: 50px;
+}
+.desertyinapitki h1{
+     color: #e8dcc5;
+    margin-top: 40px;
+    margin-left: 165px;
+}
+.desertyinapitkiimg1{
+    height: 300px;
+    width: 470px;
+    border-radius: 20px;
+    margin-left: 160px;
+}
+.desertyinapitkiimg2{
+    height: 300px;
+    width: 420px;
+    border-radius: 20px;
+}
+.desertyinapitkiimg3{
+    height: 300px;
+    width: 470px;
+    border-radius: 20px;
+    margin-left: 160px;
+}
+.desertyinapitkiimg4{
+    height: 300px;
+    width: 420px;
+    border-radius: 20px;
+}
+.desertyinapitkiimg1desertyinapitkiimg2{
+     display: flex;
+    margin-top: 30px;
+    gap: 50px;
+}
+.desertyinapitkiimg3desertyinapitkiimg4{
+     display: flex;
+    margin-top: 30px;
+    gap: 50px;
+}
+.detalivela{
+    background-image: url(img/elegant-black-gold-marble-effect-background-with-gold-glitter_1048-18886\ \(2\).avif);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    height: 140vh;
+    width: 100%;
+    display: flow-root;
+    gap: 50px;
+}
+.detalivela h1{
+    color: #e8dcc5;
+    margin-top: 50px;
+    margin-left: 165px;
+}
+.detalivelaimg1{
+    height: 300px;
+    width: 470px;
+    border-radius: 20px;
+    margin-left: 160px;
+}
+.detalivelaimg2{
+    height: 300px;
+    width: 470px;
+    border-radius: 20px;
+}
+.detalivelaimg3{
+    height: 300px;
+    width: 470px;
+    border-radius: 20px;
+    margin-left: 160px;
+}
+.detalivelaimg4{
+    height: 300px;
+    width: 470px;
+    border-radius: 20px;
+}
+.detalivelaimg1detalivelaimg2{
+     display: flex;
+    margin-top: 30px;
+    gap: 50px;
+}
+.detalivelaimg3detalivelaimg4{
+     display: flex;
+    margin-top: 30px;
+    gap: 50px;
+}
+.galereyvela{
+    margin-top: 140px;
+    color: #dfb259;
+    text-align: center;
+    font-size: 150px;
+    font-weight: 300;
+
+}
+.galereyrestorant{
+    color: rgb(148, 147, 147);
+    text-align: center;
+}
+.galereygalerey{
+    color: #f7e1b5;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 30px;
+}
+.glav a.active{
+    color: #efd095;
+    position: relative;
+    display: inline-block;
+}
+.glav a.active::after{
+    content: "";
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #e69f11;
+}
+.burger-overley{
+    display: none;
+}
+.burger-panel{
+    display: none;
+}
+@media (min-width: 320px) and (max-width: 600px){
+    body{
+        width: 100%;
+    }
+    .glav{
+        display: none;
+    }
+    .text{
+        margin-left: 40px;
+    }
+    .tex{
+        margin-left: 51px;
+    }
+    .burger{
+       display: flex;
+       flex-direction: column;
+       gap: 6px;
+       margin-right: 20px;
+    }
+    .burger span{
+        display: block;
+        width: 28px;
+        height: 2px;
+        background-color: #e8d095;
+    }
+    .restoran{
+        font-size: 14px;
+        margin-top: 20px;
+    }
+    .zab{
+        display: none;
+    }
+    .vela{
+        box-sizing: border-box;
+        margin-left: 0;
+        width: 100%;
+    }
+    .burger-panel{
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 80%;
+        max-width: 360px;
+        height: 100vh;
+        background-color: #090807;
+        border-left: 1px solid #b89559;
+        border-radius: 25px 0 0 25px;
+        z-index: 1001;
+        padding: 25px 18px;
+
+        transform: translateX(100%);
+        transition: 0.4s ease;
+
+        display: flex;
+        flex-direction: column;
+    }
+    .burger-panel.active{
+        transform: translateX(0);
+    }
+    .burger-overley{
+        position: fixed;
+        inset: 0;
+        background-color: rgba(0,0,0,0.7);
+        opacity: 0;
+        visibility: hidden;
+        transition: 0.4s;
+        z-index: 1000;
+    }
+    .burger-overley.active{
+        opacity: 1;
+        visibility: visible;
+    }
+    .burger-top{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-bottom: 25px;
+        border-bottom: 1px solid #80683f;
+    }
+    .burger-logo span{
+         display: block;
+         font-size: 10px;
+         letter-spacing: 4px;
+    }
+    .burger-close{
+        background: none;
+        border: none;
+        color: #c49a5a;
+        font-size: 38px;
+        cursor: pointer;
+    }
+    .burger-links{
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 25px;
+    }
+    .burger-links a{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px;
+        border: 1px solid #29231b;
+        border-radius: 20px;
+        color: #eee2ce;
+        text-decoration: none;
+    }
+    .burger-links a span{
+        color: #c49a5a;
+        font-size: 25px;
+    }
+    .burger-social{
+        margin-top: auto;
+        padding: 20px 0;
+        border-top: 1px solid #80683f;
+        display: flex;
+        justify-content: space-between;
+        color: #c49a5a;
+        font-size: 10px;
+    }
+    .galereyvela{
+        margin-top: 100px;
+        font-size: 70px;
+    }
+    .galereyrestorant{
+        font-size: 20px;
+        margin-top: 10px;
+    }
+    .galereygalerey{
+        font-size: 30px;
+        margin-bottom: 40px;
+    }
+
+.intereriatmosfera{
+    background-color: rgb(78, 78, 78);
+    height: 65vh;
+}
+    .intereriatmosfera h1{
+    color: #e8dcc5;
+    margin-top: 0px;
+    margin-left: 0;
+    font-size: 20px;
+    margin-left: 20px;
+}
+.intereriatmosferaimg1{
+    height: 100px;
+    width: 210px;
+    border-radius: 20px;
+    margin-left: 0px;
+}
+.intereriatmosferaimg2{
+     height: 100px;
+    width: 160px;
+    border-radius: 20px;
+}
+.intereriatmosferaimg3{
+     height: 100px;
+    width: 210px;
+    border-radius: 20px;
+    margin-left: 0px;
+}
+.intereriatmosferaimg4{
+    height: 100px;
+    width: 210px;
+    border-radius: 20px;
+}
+.intereriatmosferaimg1intereriatmosferaimg2{
+    display: flex;
+    margin-top: 30px;
+    gap: 10px;
+}
+.intereriatmosferaimg3intereriatmosferaimg4{
+    display: flex;
+    margin-top: 30px;
+    gap: 10px;
+}
+.nashibluda{
+    background: none;
+}
+.nashibludamedia{
+    background-color: rgb(78, 78, 78);
+    height: 90vh;
+}
+    .nashibluda h1{
+    color: #e8dcc5;
+    margin-top: 20px;
+    margin-left: 0;
+    font-size: 25px;
+    margin-left: 20px;
+}
+.nashibludaimg1{
+    height: 100px;
+    width: 210px;
+    border-radius: 20px;
+    margin-left: 0px;
+}
+.nashibludaimg2{
+     height: 100px;
+    width: 160px;
+    border-radius: 20px;
+}
+.nashibludaimg3{
+     height: 100px;
+    width: 210px;
+    border-radius: 20px;
+    margin-left: 0px;
+}
+.nashibludaimg4{
+    height: 100px;
+    width: 210px;
+    border-radius: 20px;
+}
+.nashibludaimg5{
+    height: 100px;
+    width: 210px;
+    border-radius: 20px;
+    margin-left: 0;
+}
+.nashibludaimg6{
+    height: 100px;
+    width: 210px;
+    border-radius: 20px;
+}
+.nashibludaimg1nashibludaimg2{
+    display: flex;
+    margin-top: 30px;
+    gap: 10px;
+}
+.nashibludaimg3nashibludaimg4{
+    display: flex;
+    margin-top: 30px;
+    gap: 10px;
+}
+.nashibludaimg5nashibludaimg6{
+    display: flex;
+    margin-top: 30px;
+    gap: 10px;
+}
+.desertyinapitki{
+    background: none;
+}
+.desertyinapitkimedia{
+    background-color: rgb(78, 78, 78);
+    height: 70vh;
+}
+    .desertyinapitki h1{
+    color: #e8dcc5;
+    margin-top: 20px;
+    margin-left: 0;
+    font-size: 20px;
+    margin-left: 20px;
+}
+.desertyinapitkiimg1{
+    height: 100px;
+    width: 210px;
+    border-radius: 20px;
+    margin-left: 0px;
+}
+.desertyinapitkiimg2{
+     height: 100px;
+    width: 160px;
+    border-radius: 20px;
+}
+.desertyinapitkiimg3{
+     height: 100px;
+    width: 210px;
+    border-radius: 20px;
+    margin-left: 0px;
+}
+.desertyinapitkiimg4{
+    height: 100px;
+    width: 210px;
+    border-radius: 20px;
+}
+.desertyinapitkiimg1desertyinapitkiimg2{
+    display: flex;
+    margin-top: 30px;
+    gap: 10px;
+}
+.desertyinapitkiimg3desertyinapitkiimg4{
+    display: flex;
+    margin-top: 30px;
+    gap: 10px;
+}
+.detalivela{
+    background: none;
+}
+.detalivelamedia{
+    background-color: rgb(78, 78, 78);
+    height: 70vh;
+}
+    .detalivela h1{
+    color: #e8dcc5;
+    margin-top: 20px;
+    margin-left: 0;
+    font-size: 20px;
+    margin-left: 20px;
+}
+.detalivelaimg1{
+    height: 100px;
+    width: 210px;
+    border-radius: 20px;
+    margin-left: 0px;
+}
+.detalivelaimg2{
+     height: 100px;
+    width: 160px;
+    border-radius: 20px;
+}
+.detalivelaimg3{
+     height: 100px;
+    width: 210px;
+    border-radius: 20px;
+    margin-left: 0px;
+}
+.detalivelaimg4{
+    height: 100px;
+    width: 210px;
+    border-radius: 20px;
+}
+.detalivelaimg1detalivelaimg2{
+    display: flex;
+    margin-top: 30px;
+    gap: 10px;
+}
+.detalivelaimg3detalivelaimg4{
+    display: flex;
+    margin-top: 30px;
+    gap: 10px;
+}
+}
+@media (min-width: 601px) and (max-width: 1024px){
+    .text{
+        margin-left: 30px;
+        font-size: 18px;
+    }
+    .tex{
+        margin-left: 35px;
+        font-size: 8px;
+    }
+    .glav{
+        gap: 15px;
+        font-size: 13px;
+        margin-left: -10px;
+    }
+    .zab{
+        margin-right: 540px;
+        font-size: 12px;
+        width: 157px;
+    }
+}
+    </style>
+</head>
+<body>
+    <div class="vela">
+        <div>
+            <h1 class="text">V E L A</h1>
+            <h5 class="tex">RESTAURANT</h5>
+        </div>
+        <div class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+        </div>
+    <div class="glav">
+        <a href="index.html">Главная</a>
+        <a href="menu.html">Меню</a>
+        <a href="onas.html">О нас</a>
+        <a href="galerey.html" class="active">Галерея</a>
+        <a href="contacty.html">Контакты</a>
+    </div>
+    <h1 class="zab">Зaбронировать стол</h1>
+    </div>
+
+    <div class="burger-overley"></div>
+<div class="burger-panel">
+    <div class="burger-top">
+        <div class="burger-logo">
+            VELA
+            <span>RESTAURANT</span>
+        </div>
+
+        <button class="burger-close">x</button>
+    </div>
+    <div class="burger-links">
+        <a href="index.html">Главная <span>></span></a>
+        <a href="menu.html">Меню <span>></span></a>
+        <a href="onas.html">О нас <span>></span></a>
+        <a href="galerey.html">Галерея <span>></span></a>
+        <a href="contacty.html">Контакты <span>></span></a>
+    </div>
+
+    <div class="burger-social">
+        <span>INSTAGRAM</span>
+        <span>TELEGRAM</span>
+        <span>YOUTUBE</span>
+    </div>
+</div>
+
+    <div class="velagallery">
+        <h1 class="galereyvela">VELA</h1>
+        <h2 class="galereyrestorant"> &mdash;&mdash; R E S T A U R A N T &mdash;&mdash;</h2>
+        <h3 class="galereygalerey">Gallery &middot; Галерея</h3>
+        <div class="intereriatmosfera">
+            <h1>Интерьер и атмосфера</h1>
+          <div class="intereriatmosferaimg1intereriatmosferaimg2">
+            <img src="img/19_03_DSC_5338.jpg" class="intereriatmosferaimg1">
+            <img src="img/Романтический ужин при свечах (1).png" class="intereriatmosferaimg2">
+          </div>
+          <div class="intereriatmosferaimg3intereriatmosferaimg4">
+            <img src="img/images (22).jpg" class="intereriatmosferaimg3">
+            <img src="img/roskoshnyy-restoran-ot-arkhitekturnogo-byuro-riis-retail-v-daniya-03.jpg" class="intereriatmosferaimg4">
+          </div>
+        </div>
+        <div class="nashibluda nashibludamedia">
+            <h1>Наши блюда</h1>
+          <div class="nashibludaimg1nashibludaimg2">
+            <img src="img/images (23).jpg" class="nashibludaimg1">
+            <img src="img/UJvXwD0HopE.jpg" class="nashibludaimg2">
+          </div>
+          <div class="nashibludaimg3nashibludaimg4">
+            <img src="img/5000x3338_0xac120003_13480871911628525371.jpg" class="nashibludaimg3">
+            <img src="img/images (24).jpg" class="nashibludaimg4">
+          </div>
+          <div class="nashibludaimg5nashibludaimg6">
+            <img src="img/file.jpg" class="nashibludaimg5">
+            <img src="img/images (25).jpg" class="nashibludaimg6">
+          </div>
+        </div>
+        <div class="desertyinapitki desertyinapitkimedia">
+            <h1>Десерты и напитки</h1>
+          <div class="desertyinapitkiimg1desertyinapitkiimg2">
+            <img src="images (26).jpg" class="desertyinapitkiimg1">
+            <img src="img/malinovyi-limonad.jpg" class="desertyinapitkiimg2">
+          </div>
+          <div class="desertyinapitkiimg3desertyinapitkiimg4">
+            <img src="img/images (27).jpg" class="desertyinapitkiimg3">
+            <img src="img/images (28).jpg" class="desertyinapitkiimg4">
+          </div>
+        </div>
+        <div class="detalivela detalivelamedia">
+            <h1>Детали VELA</h1>\
+          <div class="detalivelaimg1detalivelaimg2">
+            <img src="img/images (29).jpg" class="detalivelaimg1">
+            <img src="img/images (30).jpg" class="detalivelaimg2">
+          </div>
+          <div class="detalivelaimg3detalivelaimg4">
+            <img src="img/images (31).jpg" class="detalivelaimg3">
+            <img src="img/images (32).jpg" class="detalivelaimg4">
+          </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.vela{
+    background-color: black;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+
+}
+.text{
+    color: #e8d2a6;
+    font-weight: 300;
+    font-size: 30px;
+    margin-left: 130px;
+}
+.tex{
+    font-size: 11px;
+    color: #e8d2a6;
+    margin-left: 141px;
+}
+.glav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    gap: 30px;
+    font-size: 20px;    
+}
+.glav a{
+    text-decoration: none;
+    color: white;
+}
+.glav a:hover{
+    color: #dfb259;
+    transition: all 0.5s;
+    
+}
+.font-size{
+    font-weight: 400;
+}
+.zab{
+    color: white;
+    background: transparent;
+    border: 2px solid #e8d2a6;
+    border-radius: 100px;
+    padding: 18px 20px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 1s;
+    width: 173px;
+    margin-right: 40px;
+}
+.zab:hover{
+    background: #e8d2a6;
+    color: white;
+}   
+.contacts{
+    background-color: #000000c3;
+    height: 280vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.svyjitessnami{
+    width: 100%;
+    max-width: 1000px;
+    height: 90vh;
+    background-color: #00000081;
+    border-radius: 40px;
+    display: flow-root;
+}
+.svyjitessnami h1{
+    font-size: 14px;
+    color: #d4b170;
+    font-weight: 700;
+    margin-left: 40px;
+    margin-top: 30px;
+}
+.svyjitessnami h2{
+    color: #e8dfcf;
+    font-size: 30px;
+    margin-left: 40px;
+    margin-top: 15px;
+}
+.svyjitessnami h3{
+    color: rgb(228, 227, 218);
+    margin-left: 40px;
+    margin-top: 20px;
+}
+.contactsimg{
+    padding: 20px;
+    max-width: 1000px;
+    width: 100%;
+    height: 600px;
+    border-radius: 40px;
+    margin-top: 60px;
+}
+hr{
+    color: #d4b170;
+}
+.img1{
+    width: 55px;
+    height: 80px;
+    display: flex;
+    margin-top: 10px;
+
+}
+.img2{
+    width: 50px;
+    height: 40px;
+    display: flex;
+    margin-top: 30px;
+}
+.img3{
+    width: 35px;
+    height: 35px;
+    display: flex;
+    margin-top: 40px;
+    margin-left: 15px;
+}
+.svyjitessnami h4{
+    margin-left: 20px;
+    color: rgb(240, 232, 232);
+    font-size: 25px;
+    display: flow-root;
+}
+.svyjitessnami  h5{
+    margin-left: 70px;
+    color: #f1eadd;
+    font-size: 18px;
+    display: flow-root;
+}
+.display{
+    display: flex;
+}
+.adres{
+    margin-top: 30px;
+}
+.telefon{
+    margin-top: 30px;
+}
+.vremy{
+    margin-top: 30px;
+}
+.nadpis{
+    color: #dfb259;
+    text-align: center;
+    margin-top: 60px;
+    font-size: 50px;
+}
+.nadpiss{
+    color: rgba(255, 255, 255, 0.742);
+    text-align: center;
+    font-size: 60px;
+    font-weight: 500;
+    margin-top: 20px;
+}
+.nadpisss{
+    color: #cbcbcb;
+    text-align: center;
+    font-stretch: 25px;
+    margin-top: 20px;
+}
+.glav a.active{
+    color: #efd095;
+    position: relative;
+    display: inline-block;
+}
+.glav a.active::after{
+    content: "";
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #e69f11;
+}
+.burger-overley{
+    display: none;
+}
+.burger-panel{
+    display: none;
+}
+@media (min-width: 320px) and (max-width: 600px){
+    body{
+        width: 100%;
+    }
+    .glav{
+        display: none;
+    }
+    .text{
+        margin-left: 40px;
+    }
+    .tex{
+        margin-left: 51px;
+    }
+    .burger{
+       display: flex;
+       flex-direction: column;
+       gap: 6px;
+       margin-right: 20px;
+    }
+    .burger span{
+        display: block;
+        width: 28px;
+        height: 2px;
+        background-color: #e8d095;
+    }
+    .restoran{
+        font-size: 14px;
+        margin-top: 20px;
+    }
+    .zab{
+        display: none;
+    }
+    .vela{
+        box-sizing: border-box;
+        margin-left: 0;
+        width: 100%;
+    }
+    .burger-panel{
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 80%;
+        max-width: 360px;
+        height: 100vh;
+        background-color: #090807;
+        border-left: 1px solid #b89559;
+        border-radius: 25px 0 0 25px;
+        z-index: 1001;
+        padding: 25px 18px;
+
+        transform: translateX(100%);
+        transition: 0.4s ease;
+
+        display: flex;
+        flex-direction: column;
+    }
+    .burger-panel.active{
+        transform: translateX(0);
+    }
+    .burger-overley{
+        position: fixed;
+        inset: 0;
+        background-color: rgba(0,0,0,0.7);
+        opacity: 0;
+        visibility: hidden;
+        transition: 0.4s;
+        z-index: 1000;
+    }
+    .burger-overley.active{
+        opacity: 1;
+        visibility: visible;
+    }
+    .burger-top{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-bottom: 25px;
+        border-bottom: 1px solid #80683f;
+    }
+    .burger-logo span{
+         display: block;
+         font-size: 10px;
+         letter-spacing: 4px;
+    }
+    .burger-close{
+        background: none;
+        border: none;
+        color: #c49a5a;
+        font-size: 38px;
+        cursor: pointer;
+    }
+    .burger-links{
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 25px;
+    }
+    .burger-links a{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px;
+        border: 1px solid #29231b;
+        border-radius: 20px;
+        color: #eee2ce;
+        text-decoration: none;
+    }
+    .burger-links a span{
+        color: #c49a5a;
+        font-size: 25px;
+    }
+    .burger-social{
+        margin-top: auto;
+        padding: 20px 0;
+        border-top: 1px solid #80683f;
+        display: flex;
+        justify-content: space-between;
+        color: #c49a5a;
+        font-size: 10px;
+    }
+    .nadpis{
+        font-size: 35px;
+        margin-top: 100px;
+    }
+    .contactsimg{
+        width: 100%;
+        height: 400px;
+        margin-left: 10px;
+    }
+    .svyjitessnami{
+        margin-left: 0px;
+        background-color: #00000081;
+        height: 130vh;
+        width: 100%;
+    }
+}
+@media (min-width: 601px) and (max-width: 1024px){
+    .text{
+        margin-left: 30px;
+        font-size: 18px;
+    }
+    .tex{
+        margin-left: 35px;
+        font-size: 8px;
+    }
+    .glav{
+        gap: 15px;
+        font-size: 13px;
+        margin-left: -10px;
+    }
+    .zab{
+        margin-right: 10px;
+        font-size: 12px;
+        width: 157px;
+    }
+}
+    </style>
+</head>
+<body>
+     <div class="vela">
+        <div>
+            <h1 class="text">V E L A</h1>
+            <h5 class="tex">RESTAURANT</h5>
+        </div>
+        <div class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+        </div>
+    <div class="glav">
+        <a href="index.html">Главная</a>
+        <a href="menu.html">Меню</a>
+        <a href="onas.html">О нас</a>
+        <a href="galerey.html">Галерея</a>
+        <a href="contacty.html" class="active">Контакты</a>
+    </div>
+    <h1 class="zab">Зaбронировать стол</h1>
+    </div>
+
+    <div class="burger-overley"></div>
+<div class="burger-panel">
+    <div class="burger-top">
+        <div class="burger-logo">
+            VELA
+            <span>RESTAURANT</span>
+        </div>
+
+        <button class="burger-close">x</button>
+    </div>
+    <div class="burger-links">
+        <a href="index.html">Главная <span>></span></a>
+        <a href="menu.html">Меню <span>></span></a>
+        <a href="onas.html">О нас <span>></span></a>
+        <a href="galerey.html">Галерея <span>></span></a>
+        <a href="contacty.html">Контакты <span>></span></a>
+    </div>
+
+    <div class="burger-social">
+        <span>INSTAGRAM</span>
+        <span>TELEGRAM</span>
+        <span>YOUTUBE</span>
+    </div>
+</div>
+
+    <div class="contacts">
+      <div class="contactyimg">
+        <h1 class="nadpis">&mdash; КОНТАКТЫ &mdash;</h1>
+        <h2 class="nadpiss"> V E L A </h2>
+        <h3 class="nadpisss"> R E S T A U R A N T </h3>
+            <img src="img/blurred-restaurant-entrance_926199-3389648.avif" class="contactsimg">
+
+        <div class="svyjitessnami">
+            <h1>БУДЕМ РАДЫ ВАС ВИДЕТЬ</h1>
+            <h2>Свяжитесь с нами</h2>
+            <h3>Запланируйте свой вечер в VELA &mdash; мы будем рады стать частью ваших особенных моментов.</h3>
+            <br>
+            <br>
+            <hr>
+          <div class="display">
+            <img src="img/none-169923537-removebg-preview.png" class="img1">
+            <h4 class="adres">Наш адрес</h4>
+          </div>
+          <h5>Адрес ресторана укажем после выбора местоположения для прокета.</h5>
+            
+          <div class="display">
+            <img src="img/d-233542259-removebg-preview (1).png" class="img2">
+            <h4 class="telefon">Телефон</h4>
+
+          </div>
+            <h5>Добавим номер для связи с рестораном.</h5>
+          <div class="display">
+            <img src="img/images__35_-removebg-preview.png" class="img3">
+            <h4 class="vremy">Время работы</h4>
+          </div>
+            <h5>Ежедневно, 10:00-23:00 &mdash; пример для нашего макета.</h5>
+           
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
