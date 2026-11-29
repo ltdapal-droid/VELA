@@ -1185,7 +1185,7 @@ html{
     #vse{
     
         background-color: #000000e7;
-        height: 180vh;
+        height: 235vh;
         display: flex;
         flex-wrap: wrap;
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1310,7 +1310,7 @@ html{
     #pizza{
         width: 100%;
         background-color: #000000e7;
-        height: 180vh;
+        height: 235vh;
         display: flex;
         flex-wrap: wrap;
         grid-template-columns: repeat(2, 1fr);
@@ -1400,7 +1400,7 @@ html{
     }
     #pasta{
         background-color: #000000e7;
-        height: 180vh;
+        height: 235vh;
         display: flex;
         flex-wrap: wrap;
         grid-template-columns: repeat(2, 1fr);
@@ -1499,7 +1499,7 @@ html{
     #bluda{
         width: 100%;
         background-color: #000000e7;
-        height: 180vh;
+        height: 235vh;
         display: flex;
         flex-wrap: wrap;
         grid-template-columns: repeat(2, 1fr);
@@ -1594,7 +1594,7 @@ html{
     #salaty{
         width: 100%;
         background-color: #000000e7;
-        height: 180vh;
+        height: 250vh;
         display: flex;
         flex-wrap: wrap;
         grid-template-columns: repeat(2, 1fr);
@@ -1685,7 +1685,7 @@ html{
     #deserty{
         width: 100%;
         background-color: #000000e7;
-        height: 180vh;
+        height: 235vh;
         display: flex;
         flex-wrap: wrap;
         grid-template-columns: repeat(2, 1fr);
@@ -1779,7 +1779,8 @@ html{
     #napitki{
         width: 100%;
         background-color: #000000e7;
-        height: 200vh;
+        height: auto;
+        padding-bottom: 30px;
         display: flex;
         flex-wrap: wrap;
         grid-template-columns: repeat(2, 1fr);
@@ -2008,15 +2009,6 @@ html{
         background-color: #000000e7;
         height: 140vh;
     }
-    .margarita{
-        width: calc(50% - 5px);
-    }
-    .pastasgribami{
-         width: calc(50% - 5px);
-    }
-    .margarita img{
-        height: 110px;
-    }
     .pastasgribami p{
         font-size: 14px;
     }
@@ -2060,7 +2052,7 @@ html{
         height: 140vh;
     }
     .pastasgribami img{
-        height: 120px;
+        height: 160px;
     }
     .cezar h3{
         font-size: 13px;
@@ -2089,5 +2081,91 @@ html{
         flex-wrap: wrap;
         background-color: #000000e7;
         height: 140vh;
+    }
+}
+@media (min-width: 1025px) and (max-width: 1200px){
+    .fon{
+        background-size: cover;
+        background-position: center; 
+        height: 40vh;
+    }
+    .tex{
+        margin-left: 50px;
+    }
+    .text{
+        margin-left: 41px;
+    }
+    .vela{
+        width: 100%;
+    }
+    .glav{
+        gap: 40px;
+        font-size: 20px;
+    }
+    .zab{
+        margin-right: 10px;
+        font-size: 12px;
+        width: 157px;
+    }
+    .restoran{
+        margin-top: 20px;
+        margin-left: 50px;
+    }
+    .kyxne{
+        margin-left: 50px;
+    }
+    .vkus{
+        margin-left: 50px;
+    }
+    .obydenyt{
+        margin-left: -100px;
+    }
+    #vse{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    #pizza{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    #pasta{
+        display: flex;
+        flex-wrap: wrap;
+    }   
+    #bluda{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    #salaty{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    #deserty{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    #napitki{
+        display: flex;
+        flex-wrap: wrap;
+        height: auto;
+        padding-bottom: 100px;
+    }
+    .margarita{
+        margin-top: 20px;
+    }
+    .pastasgribami{
+        margin-top: 20px;
+    }   
+    .steyk{
+        margin-top: 20px;
+    }
+    .cezar{
+        margin-top: 20px;
+    }
+    .fondan{
+        margin-top: 20px;
+    }
+    .pizzanadpis{
+        margin-top: 200px;
     }
 }
